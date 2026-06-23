@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+streamlit
+jupyter
+nbconvert
+nbformat
+ipykernel
+scipy
+fastparquet
